@@ -1,4 +1,4 @@
-☕ Coffee Sales Analysis Dashboard
+Coffee Sales Analysis Dashboard
 🎯 Objective
 Analyze coffee shop sales data to gain insights into performance, customer preferences, and revenue trends.
 Helps managers to track sales, identify top products, and make data-driven decisions.
